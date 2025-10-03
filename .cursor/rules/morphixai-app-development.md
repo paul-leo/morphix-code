@@ -1,6 +1,6 @@
 ---
 description: MorphixAI 应用开发规范 - 基于官方文档
-globs: ["src/app/**/*.jsx", "src/app/**/*.js", "src/app/**/*.ts", "src/app/**/*.tsx", "src/app/**/*.css"]
+globs: ["src/**/*.jsx", "src/**/*.js", "src/**/*.ts", "src/**/*.tsx", "src/**/*.css", "!src/_dev/**"]
 alwaysApply: true
 ---
 
@@ -18,10 +18,12 @@ alwaysApply: true
 
 ### 标准结构
 ```
-src/app/
+src/
 ├── app.jsx              # 应用入口文件（必需）
 ├── components/          # 组件目录
-└── styles/             # CSS 模块样式
+├── styles/              # CSS 模块样式
+└── _dev/                # CLI 内部目录（禁止修改）
+    └── app-files.js     # 自动生成的虚拟文件
 ```
 
 ## 🛠 技术规范
